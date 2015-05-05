@@ -3,7 +3,7 @@
 This summer there's a grand opening for a new building in Malmo, the magnificent "Niagara". Niagara consists of three linked buildings, five, seven and eleven floors tall. Niagara will host both The faculty of Culture and Society and The faculty of Technology and Society from Malmo University.
 
 Niagara will have around 500 office spaces and room for 6 500 students.
-Please refer to [mah.se](https://www.mah.se/niagara) for more information about the building(s).
+_Please refer to [mah.se](https://www.mah.se/niagara) for more information about the building(s)._
 
 We are tasked to design and develop a system for one or more public screens in this context, the concept should also involve a secondary screen using an app built in Android.
 
