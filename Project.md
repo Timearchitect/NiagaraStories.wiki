@@ -9,9 +9,13 @@ We are tasked to design and develop a system for one or more public screens in t
 The project time is 5 weeks where our time is distributed as followed
 
 * Week 1 - Concept development, research, usability testing, etc.
+
 * Week 2 - System development
+
 * Week 3 - System development
+
 * Week 4 - Betatesting
+
 * Week 5 - Fix bugs, clean code and finilize and present the project
 
 # 3. Tools
