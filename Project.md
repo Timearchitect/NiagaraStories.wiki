@@ -1,4 +1,4 @@
-#  1. Task: Public- & secondary screen system
+#  1. Task
 
 ***
 
@@ -8,7 +8,7 @@ We are tasked to design and develop a system for one or more public screens in t
 
 ***
 
-2. Time plan
+# 2. Time plan
 
 ***
 
@@ -22,7 +22,7 @@ The project time is 5 weeks where our time is distributed as followed
 
 ***
 
-3. Tools
+# 3. Tools
 
 ***
 Programming for public screen system: **Eclipse**
