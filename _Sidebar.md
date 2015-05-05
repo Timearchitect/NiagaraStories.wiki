@@ -1,5 +1,4 @@
 **[[Project Niagara]]**
-* [[Home]]
 * [[Task Description]]
 * [[Concept Description]]
 
