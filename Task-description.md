@@ -5,7 +5,7 @@ This summer there's a grand opening for a new building in Malmo, the magnificent
 Niagara will have around 500 office spaces and room for 6 500 students.
 _Please refer to [mah.se](https://www.mah.se/niagara) for more information about the building(s)._
 
-We are tasked to design and develop a system for one or more public screens in this context, the concept should also involve a secondary screen using an app built in Android.
+Our task is to design and develop a system for one or more public screens in this context, the system should also involve a secondary screen using an app built in Android. The system should be presentable for the opening of the building, this summer.
 
 # 2. Time plan
 
