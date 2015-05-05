@@ -1,16 +1,10 @@
 #  1. Task
 
-***
-
 This summer there's a grand opening for a new building in Malmo, the magnificent "Niagara". Niagara consists of three linked buildings, five, seven and eleven floors tall. Niagara will host both The faculty of Culture and Society and The faculty of Technology and Society from Malmo University.
 
 We are tasked to design and develop a system for one or more public screens in this context, the concept should also involve a secondary screen using an app built in Android.
 
-***
-
 # 2. Time plan
-
-***
 
 The project time is 5 weeks where our time is distributed as followed
 
@@ -20,11 +14,7 @@ The project time is 5 weeks where our time is distributed as followed
 * Week 4 - Betatesting
 * Week 5 - Fix bugs, clean code and finilize and present the project
 
-***
-
 # 3. Tools
-
-***
 
 Programming for public screen system: **Eclipse**
 Programming for Android systen: Android **Studio**
