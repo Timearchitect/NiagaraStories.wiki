@@ -1,4 +1,4 @@
-##  1. The Task: Create a system for a public and secondary screen
+#  1. Task: Public- & secondary screen system
 
 ***
 
