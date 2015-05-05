@@ -16,10 +16,12 @@ The project time is 5 weeks where our time is distributed as followed
 
 # 3. Tools
 
-Programming for public screen system: **Eclipse**
+The project will be carried out using the following tools
 
-Programming for Android systen: Android **Studio**
+* Programming for public screen system: **Eclipse**
 
-Source code management, wiki & issues: **Github**
+* Programming for Android systen: Android **Studio**
 
-Scrum tool: **Trello**
+* Source code management, wiki & issues: **Github**
+
+* Scrum tool: **Trello**
