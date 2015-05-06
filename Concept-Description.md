@@ -20,10 +20,10 @@ The most voted stories will  be displayed through a screensaver slide, which is 
 
 
 ##Features##
-1. FRIDGE is a way for users to express themselves a few words at a time on a public screen. Users can contribute to a growing story on the screen by adding and/or replacing words.
+* FRIDGE is a way for users to express themselves a few words at a time on a public screen. Users can contribute to a growing story on the screen by adding and/or replacing words.
 
-2. FRIDGE will feature a wide variety of words. These words will be divided into different combinations. A certain combination will be available to the users each week depending on what the theme for that week is. The current theme should serve as a guideline for that week’s story. The themes that will be available are: THEME1, THEME2, THEME3, and THEME4.
+* FRIDGE will feature a wide variety of words. These words will be divided into different combinations. A certain combination will be available to the users each week depending on what the theme for that week is. The current theme should serve as a guideline for that week’s story. The themes that will be available are: THEME1, THEME2, THEME3, and THEME4.
 
-3. Users can add up to 4 words each day until the screen is full, at which point it will reset 2 hours after the last word was added. At the end of each week the screen is reset making room for a new story.
+* Users can add up to 4 words each day until the screen is full, at which point it will reset 2 hours after the last word was added. At the end of each week the screen is reset making room for a new story.
 
-4. Users will be able to share the current story on Facebook/Twitter and Instagram.
+* Users will be able to share the current story on Facebook/Twitter and Instagram.
