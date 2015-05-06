@@ -1,1 +1,2 @@
 ![](https://lh4.googleusercontent.com/HhTGLspekZJNpx6fLJyLeSp1DoMDrhxs7fr2dTgSspkFwa0lLOF2F81QHVl156Btx4nmCVsRyhMkZBU=w1342-h561)
+![schema](https://github.com/Timearchitect/NiagaraStories/blob/master/ScreenSwing/wikiResources/Grafisk%20Profil%2C%20F%C3%A4rg.png)
