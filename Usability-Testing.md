@@ -47,4 +47,5 @@ Most participants felt unsure about this but some said that it should atleast be
 * _Do you feel like there's anything missing?/Other thoughts_  
 
 Some people thought it would be nice if you could share the finished stories on social media.
-One user suggested adding more "uncommon" words such as zombies or vampires to make the stories more imaginative and interesing, this would also result in a broader audiance.
+One user suggested adding more "uncommon" words such as 'zombie' or 'vampire' to make the stories more imaginative and interesing, this would also result in a broader audiance.
+Another user pointed out that the biggest challenge might be to actually reach out to students since they usually dont want to stop and think and cause of that this might go unnoticed.
