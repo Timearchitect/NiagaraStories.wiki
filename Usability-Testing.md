@@ -20,6 +20,7 @@ Usability testing description and results here.
 * Do you feel like there's anything missing?
 
 ## Testing
+![words](https://github.com/Timearchitect/NiagaraStories/blob/master/ScreenSwing/wikiResources/_DSC0113.JPG)
 We coducted our usability tests at Kranen and split into two groups to get as many participants as possible.
 In total we tested our concept on 10 people.
 
