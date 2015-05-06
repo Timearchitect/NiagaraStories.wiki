@@ -21,5 +21,23 @@ Usability testing description and results here.
 
 ## Testing
 We coducted our usability tests at Kranen and split into two groups to get as many participants as possible.
+In total we tested our concept on 10 people.
 
 ## Results
+* What do you think of the idea of having a collective poetryboard?
+Everyone was possitive towards our concept and that it would be fun if it would be to get implemented and the users would feel a sense of participation.
+
+* What kind of suggestions for themes do you have?
+The majority felt a bit uncertain or whether or not there should actually be any themes present, some thought it might just limit the creativity especially of the words are a certain theme.
+
+* How many words should each user have?
+No more than 5 words but it was nice to be able to put in more than just one word.
+
+* What do you think about the ability to move around already placed words?
+This feature was recived quite nicely cause as users said before this wouldn't limit your imagination and would be easier to keep building upon what others have started.
+
+* How often do you think the board should reset?
+Most participants felt unsure about this but some said that it should atleast be reset when it's "full" meaning when there's no more space or when the story feels done.
+
+* Do you feel like there's anything missing?
+Some people thought it would be nice if you could share the finished stories on social media.
