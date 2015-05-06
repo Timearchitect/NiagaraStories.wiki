@@ -1,5 +1,6 @@
 #Niagara Stories#
-##Detailed Concept Description##
+**Detailed Concept Description**
+
 **Group 6**
 Andersson, M. Hansson, A. He, A. Matusa, R. Winsgård, J.
 ##Introduction##
