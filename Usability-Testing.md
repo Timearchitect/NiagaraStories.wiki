@@ -1,2 +1,2 @@
 Usability testing description and results here.
-![words in envelope](https://drive.google.com/drive/u/1/folders/0B2cw_aIfm-sYfjdLUkdpTmoxdDNoUi1rWFFoWXNPd3lCZk9RdTFFRFk2aTRFLUdkaWg1Mms/0BwWQMK3oji_sfjlJWDY3MWR6LXd4OEdXLTFSdnIzTmlKRmZjei0zakR6dGhQT0d6cWtSRVE)
+![words in envelope](https://drive.google.com/open?id=0BwWQMK3oji_sNHVkeXQ1MDBROFU&authuser=1)
