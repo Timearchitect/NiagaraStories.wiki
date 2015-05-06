@@ -3,6 +3,9 @@
 
 **Group 6**
 Andersson, M. Hansson, A. He, A. Matusa, R. Winsgård, J.
+
+**Authors:**P. Nord, M. Andersson & A. Hansson
+
 ##Introduction##
 
 _Niagara Stories_ is a concept based on the classic magnetic poetry with which we aim for the construction of a creative environment. An environment where people in a public community can cooperate and create ridiculous stories by combining the words they are given. It is a social experience for people to connect through in a public community.
@@ -29,4 +32,3 @@ The most voted stories will  be displayed through a screensaver slide, which is 
 
 * Users will be able to share the current story on Facebook/Twitter and Instagram.
 
-**Autors:**P. Nord, M. Andersson & A. Hansson
