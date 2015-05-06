@@ -25,19 +25,26 @@ In total we tested our concept on 10 people.
 
 ## Results
 * _What do you think of the idea of having a collective poetryboard?_  
+
 Everyone was possitive towards our concept and that it would be fun if it would be to get implemented and the users would feel a sense of participation.
 
 * _What kind of suggestions for themes do you have?_  
+
 The majority felt a bit uncertain or whether or not there should actually be any themes present, some thought it might just limit the creativity especially of the words are a certain theme.
 
 * _How many words should each user have?_  
+
 No more than 5 words but it was nice to be able to put in more than just one word.
 
-* _What do you think about the ability to move around already placed words?_  
-This feature was recived quite nicely cause as users said before this wouldn't limit your imagination and would be easier to keep building upon what others have started.
+* _What do you think about the ability to move around already placed words?_ 
+ 
+This feature was recived quite nicely and as users pointed out in an earlier question this wouldn't limit your imagination and would be easier to keep building upon what others have started.
 
-* _How often do you think the board should reset?_  
+* _How often do you think the board should reset?_ 
+ 
 Most participants felt unsure about this but some said that it should atleast be reset when it's "full" meaning when there's no more space or when the story feels done.
 
-* _Do you feel like there's anything missing?_  
+* _Do you feel like there's anything missing?/Other thoughts_  
+
 Some people thought it would be nice if you could share the finished stories on social media.
+One user suggested adding more "uncommon" words such as zombies or vampires to make the stories more imaginative and interesing, this would also result in a broader audiance.
