@@ -12,16 +12,9 @@ _Niagara Stories_ is a concept based on the classic magnetic poetry with which w
 
 ##Interactivity##
 
-_Niagara Stories_ involves a main screen and a secondary screen. The main screen being a public screen in a larger complex of buildings and the secondary screen being a mobile phone used by visitors inside the building. through the mobile app, users will be given a set of different words each day and each day they will have the possibility to add up to four of these words onto the main screen, for public view. The user arranges and chose exactly where they want to place their words on the main screen, by dragging them around on their own screen in the mobile app. They can’t re-arrange words put up by other users — however, they will have the chance to squeeze their own words in between already placed words. 
+_Niagara Stories_ works with two screens; a main screen and a secondary screen. The main screen is the public screen located inside the building while the users’ mobile devices acts like the second screens used by people inside the building. The users interact with the main screen through the mobile app. Using the app, the users will be given a set of different words each day and will be able to add up to 4 of these words to the main screen. Everyone can then see which words have been added to the main screen and contribute by adding their or words, or by replacing existing ones. The user can arrange and choose exactly where they want to place their words on the main screen by interacting with them in the mobile app. However, a user cannot rearrange words put up by other users. Instead, they will have the chance to squeeze their own words in between existing words. The main screen will be reset at the end of each week in order to make room for new stories.
 
-From keeping the story from getting boring or the feeling that you can’t continue it in a good way, the screen will be reset every week or when it has word limit is reached.
-
-It will be times when stories get stale, but will also be times when stories will be very witty and well done. To preserve them, the community will be able through the application vote for the stories, so they will be placed in a “Hall of Flames”.
-The most voted stories will  be displayed through a screensaver slide, which is activated when the screen hasn’t been used in a set time.
-
-
-
-
+It will be times when stories may become stale, but times when stories might be very entertaining. To preserve them, the community will be able to vote for the stories through the mobile app, saving the best stories in a Hall of Fame. The most popular stories will  be displayed as a screensaver slideshow, which becomes active when the screen hasn’t been used in a certain amount of time.
 
 ##Features##
 * _Niagara Stories_ is a way for users to express themselves a few words at a time on a public screen. Users can contribute to a growing story on the screen by adding and/or replacing words.
