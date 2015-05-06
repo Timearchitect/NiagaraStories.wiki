@@ -19,4 +19,7 @@ Usability testing description and results here.
 * How often do you think the board should reset?
 * Do you feel like there's anything missing?
 
+## Testing
+We coducted our usability tests at Kranen and split into two groups to get as many participants as possible.
 
+## Results
