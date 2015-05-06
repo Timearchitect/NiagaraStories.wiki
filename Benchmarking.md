@@ -27,3 +27,6 @@ Segulljóð
 iFridge Poet Kids Edition  
 MagneticPoet  
 iFridge Poet Romance Edition  
+
+
+![brainstorming](https://github.com/Timearchitect/NiagaraStories/blob/master/ScreenSwing/wikiResources/_DSC0082.JPG)
