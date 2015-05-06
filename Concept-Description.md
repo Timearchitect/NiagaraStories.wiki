@@ -21,6 +21,8 @@ It will be times when stories may become stale, but times when stories might be 
 
 *_ Niagara Stories_ will feature a wide variety of words. These words will be divided into different combinations. A certain combination will be available to the users each week depending on what the theme for that week is. The current theme should serve as a guideline for that week’s story. The themes that will be available are: THEME1, THEME2, THEME3, and THEME4.
 
+* A scrolling tray or a side page will contain the words that the user can drag and drop into the public screen.
+
 * Users can add up to 4 words each day until the screen is full, at which point it will reset 2 hours after the last word was added. At the end of each week the screen is reset making room for a new story.
 
 * Users will be able to share the current story on Facebook/Twitter and Instagram.
