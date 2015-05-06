@@ -6,6 +6,7 @@ Each groupmember have the responsibility to communicate with the group if any pr
 
 ## Work hours
 General hours: 09:00-17:00
+
 Weekly plannings every monday during our SCRUM-meetings where groupmemebers can bring up issues such as not being able to be in school during a certain day or during certain hours.
 
 ## Communication
