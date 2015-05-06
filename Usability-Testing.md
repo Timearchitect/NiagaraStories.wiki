@@ -39,5 +39,5 @@ This feature was recived quite nicely cause as users said before this wouldn't l
 * How often do you think the board should reset?
 Most participants felt unsure about this but some said that it should atleast be reset when it's "full" meaning when there's no more space or when the story feels done.
 
-* Do you feel like there's anything missing?
+* _Do you feel like there's anything missing?_
 Some people thought it would be nice if you could share the finished stories on social media.
