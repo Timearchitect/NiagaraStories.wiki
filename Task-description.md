@@ -25,9 +25,11 @@ The project time is 5 weeks where our time is distributed as followed
 
 The project will be carried out using the following tools
 
+* Programming for digital prototype: **Processing**
+
 * Programming for public screen system: **Eclipse**
 
-* Programming for Android systen: Android **Studio**
+* Programming for Android system: Android **Studio**
 
 * Source code management, wiki & issues: **Github**
 
