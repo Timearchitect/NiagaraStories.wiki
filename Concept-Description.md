@@ -28,3 +28,5 @@ The most voted stories will  be displayed through a screensaver slide, which is 
 * Users can add up to 4 words each day until the screen is full, at which point it will reset 2 hours after the last word was added. At the end of each week the screen is reset making room for a new story.
 
 * Users will be able to share the current story on Facebook/Twitter and Instagram.
+
+**Autors:**P. Nord, M. Andersson & A. Hansson
