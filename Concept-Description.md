@@ -25,5 +25,5 @@ It will be times when stories may become stale, but times when stories might be 
 
 * Users can add up to 4 words each day until the screen is full, at which point it will reset 2 hours after the last word was added. At the end of each week the screen is reset making room for a new story.
 
-* Users will be able to share the current story on Facebook/Twitter and Instagram.
+* Users will be able to login with Facebook and share the current story on Facebook, Twitter and Instagram.
 
