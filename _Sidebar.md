@@ -14,4 +14,4 @@
 
 **Other**
 * [[Group Contract]]
-* [[Project Links]]
+* [[Resources]]
