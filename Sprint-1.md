@@ -4,6 +4,8 @@
 The goal for the first sprint was to create a very simplified version of our final concept.
 The android app should have atleast one clickable button which fetches a word from the firebase database, this word should in turn be displayed on the main monitor when clicked.  
 
+![](https://github.com/Timearchitect/NiagaraStories/raw/master/ScreenSwing/wikiResources/sprint1todo.jpg) ![](https://github.com/Timearchitect/NiagaraStories/raw/master/ScreenSwing/wikiResources/sprint1Done.jpg)
+
 <b> This week the product should: </b>
 * Have a clickable button
 * Fetch atleast one word from firebase to android
