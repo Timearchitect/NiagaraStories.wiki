@@ -1,4 +1,4 @@
-![Niagara Stories - home](https://github.com/Timearchitect/NiagaraStories/raw/master/ScreenSwing/wikiResources/wiki_home.jpg)
+#Niagara Stories - Home
 
 _a social experience for people to connect through in a public community_  
 <br>
