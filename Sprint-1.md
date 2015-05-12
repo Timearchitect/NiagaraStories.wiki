@@ -9,4 +9,6 @@ The android app should have atleast one clickable button which fetches a word fr
 * Fetch atleast one word from firebase to android
 * Send changes to firebase
 * Update eclipse from firebase
+* Display a word on the mainscreen(eclipse) when button is clicked on android
+* Display a word on the secondary screen(android)
 
