@@ -10,7 +10,7 @@
 * [[Benchmarking]]
 * [[Usability testing]]
 * [[Graphical profile]]
-* [[Prototype]]
+* [[Prototype and wireframe]]
 
 **Other**
 * [[Group Contract]]
