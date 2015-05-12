@@ -5,7 +5,7 @@
 **Systems**
 * [[Public Screen]]
 * [[Secondary Screen]]
-* [[Firebase flowcharts]]
+* [[Flowcharts]]
 
 **Research**
 * [[Benchmarking]]
