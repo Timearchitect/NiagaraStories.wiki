@@ -1,5 +1,4 @@
-_a social experience for people to connect through in a public community_
-
+_a social experience for people to connect through in a public community_  
 <br>
 
 ![visual](https://github.com/Timearchitect/NiagaraStories/blob/master/ScreenSwing/wikiResources/concept.jpg)
