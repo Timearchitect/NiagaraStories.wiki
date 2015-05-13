@@ -8,7 +8,7 @@
 **Systems**
 * [[Public Screen]]
 * [[Secondary Screen]]
-* [[Flowcharts]]
+* [[Flowcharts & Datastructures]]
 
 **Research**
 * [[Benchmarking]]
