@@ -14,8 +14,9 @@ The android app should have atleast one clickable button which fetches a word fr
 * Display a word on the mainscreen(eclipse) when button is clicked on android
 * Display a word on the secondary screen(android)
 
-Android App:
+
+# Android friday App:
 ![android app](https://github.com/Timearchitect/NiagaraStories/blob/master/ScreenSwing/wikiResources/sprint%201%20android.jpg)
 
-Eclipse App:
+# Eclipse friday App:
 ![eclipse app](https://github.com/Timearchitect/NiagaraStories/blob/master/ScreenSwing/wikiResources/sprint1%20result.jpg)
