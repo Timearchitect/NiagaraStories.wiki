@@ -7,6 +7,7 @@
 * [[Sprint 2]]
 
 **Systems**
+* [[Icons]]
 * [[Public Screen]]
 * [[Secondary Screen]]
 * [[Flowcharts & Datastructures]]
