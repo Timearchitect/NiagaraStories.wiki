@@ -20,12 +20,15 @@ _We solved this by using a method to retrieve how much a scroll has been scrolle
 
 # Achievements
 **The Rain**
+
 The Minecraft rain has recieved a visual overhaul including mist at the bottom of the screen from water hitting the "ground", vortex physics when the user taps their screen, and a clearer sense of collision when the rain drops hit the words.
 
 **Realtime Word Movement**
+
 Words now update their positions in realtime as their position data is being sent through Android to Firebase and read directly by Eclipse, mimicing the movement happening on the mobile device.
 
 **User Figures**
+
 Instead of the distasteful color combinations projecting the original figures, users are now represented by animated, hovering crosshairs in a single, randomly picked color. 
 
 # Retrospective
