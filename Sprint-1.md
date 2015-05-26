@@ -1,4 +1,4 @@
-# Summary Sprint 1 
+# Sprint 1 summary 
 
 ### Deliverables  
 The goal for the first sprint was to create a very simplified version of our final concept.
