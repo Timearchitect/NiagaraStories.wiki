@@ -1,6 +1,3 @@
-Usability testing description and results here.
-
-
 ## Pre-planning
 * Create a bunch of words on small papers
 * Deal out X amount of words to each test person and let them place it on a paper
