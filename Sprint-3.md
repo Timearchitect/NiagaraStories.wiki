@@ -1,4 +1,4 @@
-# Sprint 2 summary
+# Sprint 3 summary
 
 (picture?)
 
