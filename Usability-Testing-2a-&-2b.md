@@ -4,8 +4,10 @@
 The goal for this weeks usertests were to try out our application on other people to see how the app actually holds up when other people use it.
 
 # Questions for the participants
-_* Should the waterfall collide with the words or be used as a background effect?_  
-_* How often should the number of moves reset?_
+* _Should the waterfall collide with the words or be used as a background effect?_
+* _How often should the number of moves reset?_
+* _General thoughts?_
+* _Stress test_
 
 # Testing
 For our first usertest we setup a station with a computer and a phone and let people try out the application with no prior instructions given.
