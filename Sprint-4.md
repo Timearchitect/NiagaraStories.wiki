@@ -12,4 +12,5 @@ After alot of tweaking minor bugs, our merge at the start of the sprint resulted
 *Obstacles*
 
 # Achievements
-...
+
+The biggest achivement during this sprint was how smooth and stable we managed to get both the java and the android part of the system. Part of how we succeeded in this was how we stripped the java program running on the main screen of all features that wasn't absolutly mandatory for our purpose. 
