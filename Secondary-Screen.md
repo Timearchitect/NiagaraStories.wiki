@@ -5,6 +5,6 @@ The secondary screen is <b>not</b> supposed to replace the main screen. Each day
 
 <i> Current state of the app </i>
 
-This is a screen shot from the app and it's current state.
+This is a screen shot from the app that show's it's current state.
 
-![](https://github.com/Timearchitect/NiagaraStories/raw/master/ScreenSwing/wikiResources/concept.jpg)
+![](https://github.com/Timearchitect/NiagaraStories/raw/master/ScreenSwing/wikiResources/phonemockup.jpg)
