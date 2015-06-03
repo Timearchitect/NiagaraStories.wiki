@@ -17,7 +17,7 @@
 **Research**
 * [[Benchmarking]]
 * [[Usability testing 1]]
-* [[Usability testing 2a & 2b]]
+* [[Usability testing 2]]
 * [[Graphical profile]]
 * [[Prototype and wireframe]]
 
